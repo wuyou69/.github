@@ -36,27 +36,38 @@
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">WuYouLab.sh</h3>
-      <p align="center">
+    <td width="50%" align="center">
+      <h3>🚀 WuYouLab.sh</h3>
+      <p><b>无忧工坊一键脚本工具箱</b></p>
+      <p>适合 Linux、Docker、NAS 和自托管服务部署。</p>
+      <p>
         <a href="https://github.com/wuyou69/WuYouLab">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=wuyou69&repo=WuYouLab&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa" />
+          <img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E9%A1%B9%E7%9B%AE-WuYouLab.sh-22d3ee?style=for-the-badge&logo=github&logoColor=black" />
         </a>
       </p>
-      <p align="center">无忧工坊一键脚本工具箱，适合 Linux、Docker、NAS 和自托管服务部署。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Shell-121826?style=flat-square&logo=gnubash&logoColor=22d3ee" />
+        <img src="https://img.shields.io/badge/Docker-121826?style=flat-square&logo=docker&logoColor=38bdf8" />
+        <img src="https://img.shields.io/badge/NAS-121826?style=flat-square&logo=serverfault&logoColor=a78bfa" />
+      </p>
     </td>
-    <td width="50%">
-      <h3 align="center">Docker Compose Manager</h3>
-      <p align="center">
+    <td width="50%" align="center">
+      <h3>🧩 Docker Compose Manager</h3>
+      <p><b>NAS 可视化 Compose 管理工具</b></p>
+      <p>更适合飞牛 NAS 和家用服务器的 Docker Compose 管理体验。</p>
+      <p>
         <a href="https://github.com/wuyou69/Docker-Compose-Manager">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=wuyou69&repo=Docker-Compose-Manager&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa" />
+          <img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E9%A1%B9%E7%9B%AE-Docker%20Compose%20Manager-8b5cf6?style=for-the-badge&logo=docker&logoColor=white" />
         </a>
       </p>
-      <p align="center">更适合 NAS 使用的 Docker Compose 可视化管理工具。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-121826?style=flat-square&logo=docker&logoColor=38bdf8" />
+        <img src="https://img.shields.io/badge/Compose-121826?style=flat-square&logo=docker&logoColor=60a5fa" />
+        <img src="https://img.shields.io/badge/Web_UI-121826?style=flat-square&logo=firefox&logoColor=f97316" />
+      </p>
     </td>
   </tr>
 </table>
-
 ---
 
 ## 🧩 我们主要折腾什么
@@ -112,7 +123,9 @@ bash <(curl -sL sh.wuyou69.top)
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=wuyou69&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa&text_color=e5e7eb)
+<img src="https://img.shields.io/badge/%E7%BB%84%E7%BB%87-WuYouLab-22d3ee?style=for-the-badge&logo=github&logoColor=black" />
+<img src="https://img.shields.io/badge/%E4%B8%BB%E8%A6%81%E6%96%B9%E5%90%91-Linux%20%7C%20Docker%20%7C%20NAS-8b5cf6?style=for-the-badge&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/%E7%90%86%E5%BF%B5-%E4%B8%80%E8%A1%8C%E5%91%BD%E4%BB%A4%E8%A7%A3%E5%86%B3%E5%A4%8D%E6%9D%82%E9%83%A8%E7%BD%B2-06b6d4?style=for-the-badge&logo=rocket&logoColor=black" />
 
 </div>
 
